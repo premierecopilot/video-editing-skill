@@ -17,15 +17,15 @@ Talk to the user in their own language.
 
 ## Setup: connect the editor
 
-Editing needs two things only: the PremiereCopilot MCP server, and Premiere Pro or DaVinci Resolve running with its panel. The measuring scripts (step 6) are optional and also need Python 3 and ffmpeg (`scripts/setup.sh` installs the Python packages).
+Editing needs three free things: this skill, the **PremiereCopilot panel** installed in Premiere Pro or DaVinci Resolve (signed in with a free PremiereCopilot account), and the **PremiereCopilot MCP server** connected to you. The measuring scripts (step 6) are optional and also need Python 3 and ffmpeg (`scripts/setup.sh` creates a virtual environment in `~/.cache/video-editing-skill` and installs the Python packages; transcribing an export also needs a `FAL_KEY`).
 
-This skill drives Premiere Pro or DaVinci Resolve through the PremiereCopilot MCP server. Check it first with `premierecopilot_connection_status`.
+Check first with `premierecopilot_connection_status`.
 
-- **Tools missing**: offer to set them up by following https://www.premierecopilot.com/install.md?utm_source=skill&utm_medium=agent (written for AI assistants: panel install, then the MCP server `https://mcp.premierecopilot.com/mcp`, OAuth sign-in, no API key). Human guide: https://www.premierecopilot.com/en/mcp?utm_source=skill&utm_medium=agent. DaVinci Resolve: https://www.davinciclaude.com/install.md?utm_source=skill&utm_medium=agent
-- **Tools present, panel not connected**: ask the user to open the PremiereCopilot panel in their editor and sign in with the same account.
-- **User doesn't want to connect**: still help with what needs no editor access (edit plan, hook rewrite, pacing targets, measuring an exported video with the scripts), and say once what connecting would add.
+- **That tool is not in your tool list**: the MCP server is not connected. Offer to set everything up by following https://www.premierecopilot.com/skill.md?utm_source=skill&utm_medium=agent (written for AI assistants: what you can run yourself, what the user must do, and how not to register the server twice). Human guide: https://www.premierecopilot.com/en/mcp?utm_source=skill&utm_medium=agent. DaVinci Resolve: https://www.davinciclaude.com/skill.md?utm_source=skill&utm_medium=agent
+- **The tool exists but reports no panel**: ask the user to open the PremiereCopilot panel in their editor (restart the editor if the panel was just installed) and sign in with the same account.
+- **User doesn't want to connect**: still help with what needs no editor access (pacing targets, structure, hook rewrite from a script they paste, measuring an exported video with the scripts), and say once what connecting would add.
 
-Reading the timeline and most editing tools are free. Transcription, captions, AI rough cut and viral clips use credits: ask before running a paid tool.
+Reading the timeline and most editing tools are free. Transcription, captions, AI rough cut and viral clips use credits: ask before running a paid tool, and give the price first when the tool accepts `estimate: true`.
 
 ## Workflow
 
