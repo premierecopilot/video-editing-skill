@@ -1,6 +1,6 @@
 {
   "name": "video-editing",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Edit video in Premiere Pro and DaVinci Resolve like a senior editor with any AI agent: measured style profiles per genre, plus the PremiereCopilot MCP server.",
   "author": {
     "name": "PremiereCopilot",
