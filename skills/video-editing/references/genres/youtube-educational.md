@@ -14,6 +14,17 @@ Hold 20 minutes of explanation by giving every sentence a picture. The host carr
 | body | chapters | each chapter reopened by its numbered card, the active number highlighted |
 | end | demo and CTA | the result played in full, then the call to action as a visual (a grid of 10 messages for "do it for 10 clients") |
 
+## Listicle format ("top 10", 8-12 min)
+| time | role | content |
+|---|---|---|
+| 0-4 s | hook | a grid of all the results, numbered tiles filling in within 0.75 s, then dimmed under one giant title word; no intro, item 1 starts before 5 s |
+| each item | chapter card, proof, verdict | giant item number in the accent color + name + small source line, then real captures and one diagram per idea, closing on who it is for ("if you want X, pick this") |
+| between items | living table of contents | the hook grid comes back with finished items dimmed, entered through a 0.2 s blur dissolve |
+| end | wrap | short to-camera verdict, then the grid again behind a giant summary title |
+
+- Mid-roll sponsor (about 1 min) built in the same graphic set, with a QR panel pinned on one side.
+- A calmer pace holds here (about 11 cuts/min, median shot 4.7 s, 215 words/min with 17 short breaths per minute) because every shot keeps animating; spike to 25 cuts/min once for a burst of demos (7 full-frame examples at 0.6 s each under a rolling count).
+
 ## Pacing
 - 10-11 cuts/min overall, plus 1.7 transition flashes/min; median shot 3.6 s; 24 words per shot.
 - **The pace speeds up**: about 8 cuts/min in the first 10 minutes (explaining the strategy), 11-15 in the demo, 21 in the final sequence. Speed up toward the end, as tension builds toward the result, rather than holding a flat pace.
@@ -37,6 +48,8 @@ See `craft/motion-graphics.md`. In short, what you see in this genre:
 - every **demo** goes through a clean rebuilt interface, with a checklist of criteria ticked off as they're said;
 - every **speed claim** gets its counter ("10 minutes", stopwatch).
 
+- **Picture-in-picture variant**: the host sits in a rounded inset bottom right for almost the whole video (14% of the width on graphic screens, up to 19% on demos), moving left when the content needs the right side; full-frame to camera only 4 times, 5-7 s each (about 4% of runtime), at the turning points and the wrap.
+
 ## Captions and text
 No full captions in long form: only a key line at the bottom of the frame at important moments, with one word highlighted in the accent color ("Human **planning**", "Learn the style **yourself** first").
 
@@ -53,6 +66,8 @@ One single set for all illustrations, dark or light. Dark version: midnight-blue
 - "White room" design: a single white room (#e5e5e5, floor shadow #c1c1c1) where a 3D camera travels from one animation to the next; every scene change is a camera move, not a cut. The host's set can stay warm and unrelated, with the color coming from each product shown.
 - The design's world can change with the topic (glowing blue stage for a tech topic, starry sky for a creative topic, sepia room and playing cards for a history topic), while keeping the system: numbered chapters, sans-serif title + hero word in italic serif, rounded cards.
 - "Blue stage" design: midnight-blue stage with light bars for all the on-screen design; white "brain" icons to stand for the skills; criteria checklists ticking off on rebuilt interfaces; white-blue blur flash between sections.
+
+- "Terminal" design: warm charcoal (#191716), one coral accent (#fd7850), off-white text (#e9e7e6); tight semibold grotesque titles with a single word in coral, monospace kickers prefixed "//"; sharp-cornered cards with a 1 px hairline; a slowly drifting band of ASCII-character terrain along the bottom 15% of every graphic screen.
 
 ## Final checklist
 - [ ] the result is shown before 5 s

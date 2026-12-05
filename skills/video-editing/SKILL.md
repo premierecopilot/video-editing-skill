@@ -1,6 +1,12 @@
 ---
 name: video-editing
-description: Edit videos to a professional standard in Premiere Pro or DaVinci Resolve with the PremiereCopilot tools, in any genre (talking-head Reels and Shorts, podcast clips, long-form YouTube, vlogs, tutorials, documentaries, UGC ads, events), using style profiles measured on videos that perform. Use it whenever the user wants to edit, clean up, pace, caption, zoom, dress up, "make it go viral", "edit it like Vox or Iman Gadzhi", or compare their edit to a reference, in any language, even if they never say "skill".
+description: Edits videos to a professional standard in Premiere Pro or DaVinci Resolve with the PremiereCopilot tools, in any genre (talking-head Reels and Shorts, podcast clips, long-form YouTube, vlogs, tutorials, documentaries, UGC ads, events), using style profiles measured on videos that perform. Use whenever the user wants to edit, clean up, pace, caption, zoom, dress up, "make it go viral", "edit it like Vox or Iman Gadzhi", or compare their edit to a reference, in any language, even if they never say "skill".
+license: MIT
+compatibility: Requires the PremiereCopilot MCP server and its panel in Premiere Pro or DaVinci Resolve. Optional, only to measure exported videos: Python 3 and ffmpeg.
+metadata:
+  author: PremiereCopilot
+  version: "1.0.1"
+  homepage: https://www.premierecopilot.com/en/skill
 ---
 
 # Video editing
@@ -10,6 +16,8 @@ This skill edits like a senior editor: start from the genre, apply numbers **mea
 Talk to the user in their own language.
 
 ## Setup: connect the editor
+
+Editing needs two things only: the PremiereCopilot MCP server, and Premiere Pro or DaVinci Resolve running with its panel. The measuring scripts (step 6) are optional and also need Python 3 and ffmpeg (`scripts/setup.sh` installs the Python packages).
 
 This skill drives Premiere Pro or DaVinci Resolve through the PremiereCopilot MCP server. Check it first with `premierecopilot_connection_status`.
 
@@ -22,7 +30,7 @@ Reading the timeline and most editing tools are free. Transcription, captions, A
 ## Workflow
 
 1. **Brief.** Genre, platform, target length, tone. If the user doesn't say, infer it from the footage (vertical + one person talking = `reels-talking-head`) and state your choice in one line instead of asking.
-2. **Read the genre sheet** in `references/genres/` and its profile `assets/style-profiles/<genre>.json`. No sheet for the genre: start from `_template.md` and the closest genre, and say so.
+2. **Read the genre sheet** in `references/genres/` and its profile `assets/style-profiles/<genre>.json`. No sheet for the genre: start from the closest one and say so. Genres: `reels-talking-head`, `youtube-educational`, `podcast-clips`, `documentary-explainer`, `motion-voiceover`.
 3. **Read the timeline** before acting (`references/mcp-cookbook.md` says which tool does what). Never guess a clip id, a track or a time.
 4. **Set the fundamentals and the edit plan, then get them approved.** Before building any on-screen design:
    - the style fundamentals, held from start to finish: two fonts, a palette pulled from the footage (`craft/color.md`), textures if there are any;
@@ -60,7 +68,12 @@ Reading the timeline and most editing tools are free. Transcription, captions, A
 | which PremiereCopilot tool for which action, and their traps | `references/mcp-cookbook.md` |
 | a genre's numbers and structure | `references/genres/<genre>.md` + `assets/style-profiles/<genre>.json` |
 | placing elements in a scene (grid, balance, 16:9 and 9:16 layouts) | `references/craft/composition.md` |
-| one specific craft (hook, captions, sound...) | `references/craft/<topic>.md` |
+| the first seconds | `references/craft/hook.md` |
+| captions and on-screen text | `references/craft/captions.md` |
+| title cards, motion graphics, screen captures | `references/craft/motion-graphics.md` |
+| transitions | `references/craft/transitions.md` |
+| color and palette | `references/craft/color.md` |
+| sound design and music | `references/craft/sound-design.md` |
 | "edit it in the <style> style" | `references/styles/<style>.md` if it exists (`iman-gadzhi.md`, `arthur-brooks.md`, `callaway.md`, `minimal-white.md`, `apple-ui.md`); for Vox, `references/genres/documentary-explainer.md` |
 | animating a title, a chart, kinetic type | a motion design skill, if one is installed |
 

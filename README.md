@@ -2,7 +2,7 @@
 
 An open source agent skill for Claude Code, Claude and any agent that reads `SKILL.md`. It gives your AI measured editing numbers per genre (cuts per minute, words per shot, hook timing, loudness), style sheets with fonts, colors and animation timings, and drives your real timeline through the [PremiereCopilot MCP server](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill).
 
-[**Install guide**](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) · [**Premiere Pro MCP**](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) · [**Download the free panel**](https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=skill)
+[**Website**](https://www.premierecopilot.com/en?utm_source=github&utm_medium=skill) · [**Discord**](https://discord.gg/WyBNCbZhBD) · [**YouTube**](https://www.youtube.com/@PremiereGPT) · [**Install guide**](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) · [**Premiere Pro MCP**](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) · [**Download the free panel**](https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=skill)
 
 [![PremiereCopilot: give Premiere superpowers with Claude](media/hero.jpg)](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill)
 
@@ -67,5 +67,20 @@ Style names describe an editing look. This project is not affiliated with or end
 **Does it work with DaVinci Resolve?** Yes, with fewer tools. See [DaVinciClaude](https://www.davinciclaude.com/en/mcp?utm_source=github&utm_medium=skill).
 
 **Is my footage uploaded?** Your edits run in your own project on your computer.
+
+## Links
+
+| | |
+|---|---|
+| Website | [premierecopilot.com](https://www.premierecopilot.com/en?utm_source=github&utm_medium=skill) |
+| DaVinci Resolve version | [davinciclaude.com](https://www.davinciclaude.com/en?utm_source=github&utm_medium=skill) |
+| Install guide | [premierecopilot.com/skill](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) |
+| MCP server | [premierecopilot.com/mcp](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) |
+| Documentation | [docs.premierecopilot.com](https://docs.premierecopilot.com/integrations/mcp?utm_source=github&utm_medium=skill) |
+| YouTube | [@PremiereGPT](https://www.youtube.com/@PremiereGPT) |
+| Instagram | [@premierecopilot](https://www.instagram.com/premierecopilot) |
+| X | [@premierecopilot](https://x.com/premierecopilot) |
+| Discord | [Join the community](https://discord.gg/WyBNCbZhBD) |
+| Support | admin@premierecopilot.com |
 
 MIT licensed. Built by [PremiereCopilot](https://www.premierecopilot.com/en?utm_source=github&utm_medium=skill).

@@ -53,6 +53,10 @@ Graphics carry the information the voice alone can't make stick (URL, tool name,
 
 - **Shape grammar**, held across the whole video: circles for people and avatars, rounded squares (about 20 px) for objects and cards, pills for emphasis, thin outlines.
 
+- **Decision screen**: pose the question ("Where are you starting?") over two columns, then dim the rejected branch to about 25% in 0.3 s as the voice picks one.
+- **Show the metaphor the voice uses**: "a Lego set" becomes design tokens drawn as bricks stacking up; "not an image generator" appears struck through.
+- Measured entrances for a clean data screen: title sharpening out of a blur in 0.2 s; list lines fading in 0.2 s, 0.1 s apart; score bars growing from the left in 0.3 s each, 0.1 s apart, after the labels have been read; paired counters rolling up in 0.6 s, each starting about 0.15 s after the previous one.
+
 ## By genre
 | genre | setting |
 |---|---|

@@ -1,5 +1,7 @@
 # PremiereCopilot tools: what to use for what
 
+Every tool below belongs to the `premierecopilot` MCP server: its fully qualified name is `premierecopilot:<tool>` (for example `premierecopilot:timeline_read`). Some clients add their own prefix; match on the server and the tool name, never on another server's tool with a similar name.
+
 The exact schemas live in the tools themselves: read them. This file says **which one to pick** and **what trips you up**.
 
 ## Read before acting

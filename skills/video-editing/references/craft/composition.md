@@ -19,6 +19,9 @@ Every scene has a single focal point, placed where the eye lands first. Everythi
 - **Depth without clutter**, and balance: a small print element (barcode, QR code, pictogram, star) in the empty corner, or two on opposite corners, otherwise the frame tips. On an empty scene: blurred, faded elements on two opposite corners (top left, bottom right).
 - The target of a demo (button + cursor) dead center in the frame.
 
+- **Label every full-frame capture** with a small monospace tag bottom left (site and what is shown, the variable part in the accent color): the viewer always knows what they are looking at.
+- A host inset is a very rounded rectangle with a thin light border and soft shadow, parked in the corner the content leaves free; the layout is designed around that empty corner.
+
 ## Templates
 **16:9**
 | scene | placement |
