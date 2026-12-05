@@ -14,9 +14,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           (cd skills && zip -qr ../video-editing.zip video-editing)
+          # Gemini CLI installs from the latest release and picks a {platform}.{name} archive before any
+          # generic asset: one full-extension archive per platform keeps the Claude app zip out of its way.
+          for p in darwin linux win32; do git archive --format=tar.gz -o "$p.video-editing.tar.gz" HEAD; done
+          assets="video-editing.zip darwin.video-editing.tar.gz linux.video-editing.tar.gz win32.video-editing.tar.gz"
           tag="v$(jq -r .version .claude-plugin/plugin.json)"
           if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" video-editing.zip --clobber
+            gh release upload "$tag" $assets --clobber
           else
-            gh release create "$tag" video-editing.zip --title "Video editing skill $tag" --notes "Upload video-editing.zip in the Claude app under Settings, Skills. Other installs: see the README."
+            gh release create "$tag" $assets --title "Video editing skill $tag" --notes "Claude app: upload video-editing.zip under Settings, Skills. Gemini CLI uses the platform archives. Other installs: see the README."
           fi
