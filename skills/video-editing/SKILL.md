@@ -2,10 +2,10 @@
 name: video-editing
 description: Edits videos to a professional standard in Premiere Pro or DaVinci Resolve with the PremiereCopilot tools, in any genre (talking-head Reels and Shorts, podcast clips, long-form YouTube, vlogs, tutorials, documentaries, UGC ads, events), using style profiles measured on videos that perform. Use whenever the user wants to edit, clean up, pace, caption, zoom, dress up, "make it go viral", "edit it like Vox or Iman Gadzhi", or compare their edit to a reference, in any language, even if they never say "skill".
 license: MIT
-compatibility: Requires the PremiereCopilot MCP server and its panel in Premiere Pro or DaVinci Resolve. Optional, only to measure exported videos: Python 3 and ffmpeg.
+compatibility: "Requires the PremiereCopilot MCP server and its panel in Premiere Pro or DaVinci Resolve. Optional, only to measure exported videos: Python 3 and ffmpeg."
 metadata:
   author: PremiereCopilot
-  version: "1.0.1"
+  version: "1.1.0"
   homepage: https://www.premierecopilot.com/en/skill
 ---
 

@@ -1,0 +1,14 @@
+{
+  "name": "premierecopilot",
+  "owner": {
+    "name": "PremiereCopilot",
+    "url": "https://www.premierecopilot.com"
+  },
+  "plugins": [
+    {
+      "name": "video-editing",
+      "source": "./",
+      "description": "Edit video in Premiere Pro and DaVinci Resolve like a senior editor."
+    }
+  ]
+}

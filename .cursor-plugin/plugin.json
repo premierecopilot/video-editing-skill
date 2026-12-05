@@ -1,0 +1,25 @@
+{
+  "name": "video-editing",
+  "version": "1.1.0",
+  "description": "Edit video in Premiere Pro and DaVinci Resolve like a senior editor with any AI agent: measured style profiles per genre, plus the PremiereCopilot MCP server.",
+  "author": {
+    "name": "PremiereCopilot",
+    "url": "https://www.premierecopilot.com"
+  },
+  "homepage": "https://www.premierecopilot.com/en/skill",
+  "repository": "https://github.com/premierecopilot/video-editing-skill",
+  "license": "MIT",
+  "keywords": [
+    "video-editing",
+    "premiere-pro",
+    "davinci-resolve",
+    "mcp",
+    "captions",
+    "reels",
+    "youtube",
+    "podcast"
+  ],
+  "displayName": "Video Editing by PremiereCopilot",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
