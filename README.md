@@ -127,6 +127,8 @@ Three scenarios, with and without the skill, live in [`evals/`](evals). Two need
 | | |
 |---|---|
 | Website | [premierecopilot.com](https://www.premierecopilot.com/en?utm_source=github&utm_medium=skill) |
+| MCP server | [premierecopilot/premiere-pro-mcp](https://github.com/premierecopilot/premiere-pro-mcp) |
+| Panel installer | [premierecopilot/premierecopilot](https://github.com/premierecopilot/premierecopilot) |
 | DaVinci Resolve version | [davinciclaude.com](https://www.davinciclaude.com/en?utm_source=github&utm_medium=skill) |
 | Install guide | [premierecopilot.com/skill](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) |
 | MCP server | [premierecopilot.com/mcp](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) |
