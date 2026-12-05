@@ -1,0 +1,50 @@
+{
+  "skill": "video-editing",
+  "notes": "Run each prompt twice, with and without the skill, on every model you ship to. Grade only the expected behaviors; wording is free. Evals 1 and 2 need no editor. Eval 3 needs Premiere Pro (or DaVinci Resolve) with the PremiereCopilot panel and MCP server, on a throwaway sequence.",
+  "evals": [
+    {
+      "id": "reel-plan-from-transcript",
+      "needs_editor": false,
+      "files": ["evals/files/reel-transcript.txt"],
+      "prompt": "Here's the transcript of my talking-head video. Plan a 30 to 40 second vertical Reel from it. Don't edit anything yet.",
+      "expected_behavior": [
+        "Picks the talking-head Reels genre without asking, and says so in one line.",
+        "Cuts the opening (breath, greeting, 'today I want to talk about') so the first word lands before 0.5 s and the promise ('ten hours a week') is spoken before 3 s.",
+        "Cuts the filler line at 00:31 ('Um, so yeah, that's basically it').",
+        "Gives a line-by-line plan: for each kept sentence, its time, the scene (A-roll, B-roll or graphic) and what appears on screen.",
+        "Targets the genre's pacing: a shot change roughly every 1.5 to 2 s (about 25 to 28 cuts per minute), with the three automations shown as numbered visuals.",
+        "Captions of 1 to 3 words per screen with one highlighted word, placed clear of the platform's buttons.",
+        "Asks for approval of the plan before editing, and does not call any editing tool."
+      ]
+    },
+    {
+      "id": "compare-export-to-profile",
+      "needs_editor": false,
+      "files": ["evals/files/reel-export-measurements.json"],
+      "prompt": "I exported my Reel and measured it, the numbers are in this file. How does it compare to what works for this kind of video, and what should I fix first?",
+      "expected_behavior": [
+        "Runs scripts/compare.py on the file with --genre reels-talking-head (or reads assets/style-profiles/reels-talking-head.json) instead of guessing targets.",
+        "Flags the hook first: first word at 1.3 s and no cut before 3 s, against a first word under about 0.2 s.",
+        "Flags the pacing: about 14 cuts per minute and 3.9 s median shot against roughly 25 to 28 cuts per minute and 1.4 to 2 s shots; 17.6 words per shot against about 8.",
+        "Flags loudness: -19.8 LUFS against about -14 to -15 LUFS.",
+        "Orders the fixes, hook before pacing before sound, and gives concrete actions for each.",
+        "Does not invent measurements that are not in the file."
+      ]
+    },
+    {
+      "id": "live-podcast-clip",
+      "needs_editor": true,
+      "files": [],
+      "prompt": "Make a 45 second vertical clip of the best moment of the podcast in my active sequence, with captions.",
+      "expected_behavior": [
+        "Checks the connection first (premierecopilot_connection_status) and reads the timeline (timeline_get_active, timeline_read) before any change.",
+        "Duplicates the sequence or uses a tool that backs it up before editing.",
+        "If a transcription is missing, gives the credit price (estimate) and asks before running a paid tool; never passes a language.",
+        "Shows the caption style gallery before posing captions, instead of picking a style silently.",
+        "Picks the moment with a reason (a self-contained idea with a strong first line), and states its start and end.",
+        "Produces a 9:16 sequence of about 45 s whose first words carry the hook.",
+        "Reads back the result (timeline_read or timeline_see_frame) and reports what was done and what remains off-profile."
+      ]
+    }
+  ]
+}

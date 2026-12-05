@@ -93,6 +93,10 @@ Everything lives in [`skills/video-editing`](skills/video-editing). The measurin
 
 Style names describe an editing look. This project is not affiliated with or endorsed by the people or companies named, nor by Adobe, Blackmagic Design or Anthropic.
 
+## Evals
+
+Three scenarios, with and without the skill, live in [`evals/`](evals). Two need no editor.
+
 ## FAQ
 
 **Can Claude edit videos in Premiere Pro?** Yes. With the PremiereCopilot MCP server, Claude reads your timeline and edits it: cuts, captions, zooms, reframing, music, exports. This skill adds the editing judgment. See [Premiere Pro in Claude](https://www.premierecopilot.com/en/mcp/claude?utm_source=github&utm_medium=skill).
