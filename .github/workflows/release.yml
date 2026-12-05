@@ -1,0 +1,22 @@
+name: release
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the Claude app zip and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd skills && zip -qr ../video-editing.zip video-editing)
+          tag="v$(jq -r .version .claude-plugin/plugin.json)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" video-editing.zip --clobber
+          else
+            gh release create "$tag" video-editing.zip --title "Video editing skill $tag" --notes "Upload video-editing.zip in the Claude app under Settings, Skills. Other installs: see the README."
+          fi

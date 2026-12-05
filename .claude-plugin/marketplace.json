@@ -1,0 +1,8 @@
+{
+  "name": "premierecopilot",
+  "owner": { "name": "PremiereCopilot", "url": "https://www.premierecopilot.com" },
+  "metadata": { "description": "AI video editing skills for Premiere Pro and DaVinci Resolve." },
+  "plugins": [
+    { "name": "video-editing", "source": "./", "description": "Edit video in Premiere Pro and DaVinci Resolve like a senior editor." }
+  ]
+}

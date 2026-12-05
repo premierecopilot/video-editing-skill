@@ -1,0 +1,8 @@
+# Video Editing Skill (PremiereCopilot)
+
+> Open source agent skill that edits video in Premiere Pro and DaVinci Resolve like a senior editor, using the PremiereCopilot MCP server.
+
+- [Install instructions for AI assistants](https://www.premierecopilot.com/skill.md)
+- [Panel and MCP setup for AI assistants](https://www.premierecopilot.com/install.md)
+- [Skill entry point](skills/video-editing/SKILL.md)
+- [Human install guide](https://www.premierecopilot.com/en/skill)
