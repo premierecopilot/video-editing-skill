@@ -1,10 +1,43 @@
-# Video Editing Skill for Claude: edit in Premiere Pro and DaVinci Resolve like a senior editor
+<p align="center">
+  <a href="https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="media/wordmark-dark.png">
+      <img src="media/wordmark-light.png" alt="PremiereCopilot" width="520">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill"><img src="https://img.shields.io/badge/Agent%20Skill-video--editing-000000?logo=claude&logoColor=white" alt="Agent Skill"></a>
+  <a href="https://github.com/premierecopilot/video-editing-skill/releases/latest"><img src="https://img.shields.io/github/v/release/premierecopilot/video-editing-skill?label=release&color=00c97b" alt="Release"></a>
+  <a href="https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill"><img src="https://img.shields.io/badge/MCP-PremiereCopilot-D97757" alt="MCP server"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0080ff" alt="License MIT"></a>
+  <a href="https://github.com/premierecopilot/video-editing-skill/stargazers"><img src="https://img.shields.io/github/stars/premierecopilot/video-editing-skill?style=flat&color=f5c518" alt="Stars"></a>
+  <a href="https://discord.gg/WyBNCbZhBD"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<h3 align="center">The video editing skill for Claude and AI agents.</h3>
+
+<p align="center">Measured editing, not guesses. Edits your real Premiere Pro and DaVinci Resolve timeline.</p>
+
+<p align="center">
+  <a href="https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=skill">Download the panel</a> ·
+  <a href="#install">Install</a> ·
+  <a href="https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill">MCP server</a> ·
+  <a href="https://docs.premierecopilot.com/integrations/mcp?utm_source=github&utm_medium=skill">Docs</a> ·
+  <a href="https://discord.gg/WyBNCbZhBD">Discord</a> ·
+  <a href="https://x.com/premierecopilot">X</a> ·
+  <a href="https://www.youtube.com/@PremiereGPT">YouTube</a> ·
+  <a href="https://www.instagram.com/premierecopilot">Instagram</a>
+</p>
+
+<p align="center">
+  <a href="https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill"><img src="media/hero.jpg" alt="PremiereCopilot: Claude editing Premiere Pro" width="100%"></a>
+</p>
+
+## Video Editing Skill for Claude: edit in Premiere Pro and DaVinci Resolve like a senior editor
 
 An open source agent skill for Claude Code, Claude and any agent that reads `SKILL.md`. It gives your AI measured editing numbers per genre (cuts per minute, words per shot, hook timing, loudness), style sheets with fonts, colors and animation timings, and drives your real timeline through the [PremiereCopilot MCP server](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill).
-
-[**Website**](https://www.premierecopilot.com/en?utm_source=github&utm_medium=skill) · [**Discord**](https://discord.gg/WyBNCbZhBD) · [**YouTube**](https://www.youtube.com/@PremiereGPT) · [**Install guide**](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) · [**Premiere Pro MCP**](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) · [**Download the free panel**](https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=skill)
-
-[![PremiereCopilot: give Premiere superpowers with Claude](media/hero.jpg)](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill)
 
 ## Install
 
