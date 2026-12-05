@@ -4,7 +4,7 @@ An open source agent skill for Claude Code, Claude and any agent that reads `SKI
 
 [**Install guide**](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill) · [**Premiere Pro MCP**](https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=skill) · [**Download the free panel**](https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=skill)
 
-[![Claude editing a Premiere Pro timeline through the PremiereCopilot MCP](media/demo.gif)](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill)
+[![PremiereCopilot: give Premiere superpowers with Claude](media/hero.jpg)](https://www.premierecopilot.com/en/skill?utm_source=github&utm_medium=skill)
 
 ## Install
 
