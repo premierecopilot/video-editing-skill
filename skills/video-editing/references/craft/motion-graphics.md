@@ -37,7 +37,8 @@ Graphics carry the information the voice alone can't make stick (URL, tool name,
   - give a real reference (screen recording, screenshots, or a motion piece to imitate): copying the real interface looks more high-end than inventing one;
   - pick 2 or 3 close references and hold a single style across the whole sequence;
   - sign off before building (script, voice, a beat sheet of the key moments, or six still frames), then fix through a written list of defects, each tied to a precise moment (second and frame);
-  - **visuals first** (characters, illustrations, shots, five still design frames), signed off, then the animation: a character drawn straight in code looks too simple;
+  - **visuals first** (characters, illustrations, shots, five still design frames), signed off, then the animation: a character drawn straight in code looks too simple. For a whole video, show a **still storyboard** of every scene (one frame each, final photos and text, no motion) and render the animations only once the compositions are approved: fixing a layout on a still costs seconds, on a render it costs a full pass;
+  - **named assets**: when a scene shows a real person, place or product, ask the user for the image and its name ("this photo is the founder"); never invent a face for a real person;
   - **one task per request**: the video or the shots first, the on-screen design on top afterward; low-res drafts, high-res final;
   - keep text editable (in the code or the title): changing a word later must not regenerate anything;
   - **watch the motion and listen to the sound yourself** before signing off: AI checks still frames, not camera speed or sound sync;
@@ -57,13 +58,32 @@ Graphics carry the information the voice alone can't make stick (URL, tool name,
 - **Show the metaphor the voice uses**: "a Lego set" becomes design tokens drawn as bricks stacking up; "not an image generator" appears struck through.
 - Measured entrances for a clean data screen: title sharpening out of a blur in 0.2 s; list lines fading in 0.2 s, 0.1 s apart; score bars growing from the left in 0.3 s each, 0.1 s apart, after the labels have been read; paired counters rolling up in 0.6 s, each starting about 0.15 s after the previous one.
 
+- **Most motion design is functional, not art**: the number that pops when the voice says an amount, the map when a country is named, the diagram when a concept is explained. Handle that majority fast and well from a catalogue of proven compositions; keep bespoke, art-directed pieces for the rare moments that need them.
+- **Pick the composition from what the sentence talks about**, and keep a catalogue sorted that way: chapter title, quote, statistic, money or income, person introduced, before/after, steps, diagram, place or map, date. One sentence, one category, one composition.
+- **Let the editor mark where the motion goes.** On the timeline, a text clip in a dedicated label color (pink, say) on an upper track means "motion design here", and its text is the brief ("introduce him, 19 years old, then a map from France to Andorra"). Animate only those spots, read each brief, and ask before filling the rest of the video on your own. The editor keeps control of placement, you do the craft.
+- Before building, settle the **global settings** once for the whole video and show them as visual choices, not jargon: style, animation feel, speed ramps, camera moves, text and object entrances, scene-to-scene transitions, transition blur, zoom amplitude, depth, fonts. Then let the user override per scene (a note, a reference to imitate, or "your call").
+
 ## By genre
 | genre | setting |
 |---|---|
 | reels-talking-head | screenshots and title cards instead of filmed B-roll; constant slow movement |
 | youtube-educational | single world, floating glass cards, big numbers, rebuilt interfaces |
-| documentary-explainer | paper collage, one accent color, black-and-white cut-outs, animation on twos |
+| documentary-explainer | paper collage, one accent color, black-and-white cut-outs, animation on twos; investigation variant: real documents with the key phrase blacked into a highlight box, grayscale map with the country in near-black |
 | podcast-clips (premium) | animations on a light background, words highlighted in an accent-color block, guest cut out |
+
+## Six style families for functional motion design
+Pick one per video and hold it.
+
+| family | look | best for |
+|---|---|---|
+| Premium | deep navy (#000331 to #111244) with violet glows (#432070), thin glowing white lines and nodes, glass cards with a soft blue rim, big white numbers | anything that must feel high-end |
+| Iman Gadzhi | near-black red (#0a0103) with a strong red (#83000e), pyramids and tiers, thin serif labels ("Top 1%") | business, motivation |
+| Paper collage | torn paper, tape, highlighters, cut-out photos on a dark grid | storytelling with personality |
+| Cool education | clear, warm, simple interfaces, handwritten notes | explaining complex ideas |
+| Documentary | real documents, highlighted proof, grayscale maps | investigations, storytelling |
+| Pixel game | the story told as a game: pixel menus ("Play"), a hero, boss fights with health bars, a world map | playful channels, journeys |
+
+Money scene seen in these families: the balance in a large serif on a dark green (#112010) textured with a faint building, one glowing curve crossing the frame. Before/after: two cut-out heads, the "before" blurred and dim, the "after" sharp with its figure in green.
 
 ## Common mistakes
 - Measurement: graphics scale animations show up as zooms of -80 to -140%/s in analyze.py; they are not camera moves.

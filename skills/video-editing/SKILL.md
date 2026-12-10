@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the PremiereCopilot MCP server and its panel in Premiere Pro or DaVinci Resolve. Optional, only to measure exported videos: Python 3 and ffmpeg."
 metadata:
   author: PremiereCopilot
-  version: "1.1.1"
+  version: "1.1.2"
   homepage: https://www.premierecopilot.com/en/skill
 ---
 
